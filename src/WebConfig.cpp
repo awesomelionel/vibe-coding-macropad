@@ -126,11 +126,11 @@ const char* htmlPage() {
 
 void redirectWithConfig(const PadConfig& config) {
   String url = "/?d0=";
-  url += padConfigPresetId(config.buttons[0], 0);
+  url += padConfigPresetId(config.buttons[0]);
   url += "&d1=";
-  url += padConfigPresetId(config.buttons[1], 1);
+  url += padConfigPresetId(config.buttons[1]);
   url += "&d2=";
-  url += padConfigPresetId(config.buttons[2], 2);
+  url += padConfigPresetId(config.buttons[2]);
   url += "&delay=";
   url += String(config.enterDelayMs);
   server.sendHeader("Location", url);

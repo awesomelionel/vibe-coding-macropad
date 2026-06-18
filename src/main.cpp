@@ -161,7 +161,7 @@ void setupPins() {
 
 void handleButtonPressed(size_t index, bool bleConnected) {
   const ButtonSlotConfig& slot = padConfig.buttons[index];
-  const char* label = padConfigButtonLabel(index, slot);
+  const char* label = padConfigButtonLabel(slot);
 
   if (slot.mode == ButtonMode::DictationHold) {
     handleDictationPressed(bleConnected);
@@ -176,7 +176,7 @@ void handleButtonPressed(size_t index, bool bleConnected) {
 
 void handleButtonReleased(size_t index, bool bleConnected) {
   const ButtonSlotConfig& slot = padConfig.buttons[index];
-  const char* label = padConfigButtonLabel(index, slot);
+  const char* label = padConfigButtonLabel(slot);
 
   if (slot.mode == ButtonMode::DictationHold) {
     if (bleConnected) {
@@ -237,9 +237,9 @@ void printStartupHelp() {
   Serial.println("Pair in System Settings -> Bluetooth, then wait for \"BLE connected\".");
   Serial.printf(
       "D0=%s, D1=%s, D2=%s, enter delay=%u ms\n",
-      padConfigButtonLabel(0, padConfig.buttons[0]),
-      padConfigButtonLabel(1, padConfig.buttons[1]),
-      padConfigButtonLabel(2, padConfig.buttons[2]),
+      padConfigButtonLabel(padConfig.buttons[0]),
+      padConfigButtonLabel(padConfig.buttons[1]),
+      padConfigButtonLabel(padConfig.buttons[2]),
       padConfig.enterDelayMs);
   Serial.println("Setup: hold D1+D2 for 3s at power-on -> Wi-Fi COMPUTAH-Setup -> http://1.1.1.1");
   Serial.printf(

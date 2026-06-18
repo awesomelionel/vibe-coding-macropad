@@ -32,10 +32,6 @@ constexpr PresetEntry kPresets[] = {
     {"esc", ButtonMode::SimpleKey, KEY_ESC},
     {"tab", ButtonMode::SimpleKey, KEY_TAB},
     {"space", ButtonMode::SimpleKey, ' '},
-    {"paste", ButtonMode::SimpleKey, KEY_F14},
-    {"undo", ButtonMode::SimpleKey, KEY_F15},
-    {"screenshot", ButtonMode::SimpleKey, KEY_F16},
-    {"spotlight", ButtonMode::SimpleKey, KEY_F17},
 };
 
 const PresetEntry* findPreset(const char* presetId) {
@@ -178,24 +174,16 @@ bool padConfigApplyPreset(ButtonSlotConfig& slot, const char* presetId) {
   return true;
 }
 
-const char* padConfigPresetId(const ButtonSlotConfig& slot, size_t buttonIndex) {
-  (void)buttonIndex;
-
+const char* padConfigPresetId(const ButtonSlotConfig& slot) {
   const PresetEntry* preset = findPresetForSlot(slot);
   if (preset != nullptr) {
     return preset->id;
   }
 
-  if (slot.mode == ButtonMode::DictationHold) {
-    return "dictation";
-  }
-
   return "f14";
 }
 
-const char* padConfigButtonLabel(size_t buttonIndex, const ButtonSlotConfig& slot) {
-  (void)buttonIndex;
-
+const char* padConfigButtonLabel(const ButtonSlotConfig& slot) {
   if (slot.mode == ButtonMode::DictationHold) {
     return "Dictation";
   }

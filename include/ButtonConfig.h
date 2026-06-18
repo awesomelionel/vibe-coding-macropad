@@ -29,8 +29,8 @@ bool padConfigSave(const PadConfig& config);
 void padConfigClearStorage();
 
 bool padConfigApplyPreset(ButtonSlotConfig& slot, const char* presetId);
-const char* padConfigPresetId(const ButtonSlotConfig& slot, size_t buttonIndex);
+const char* padConfigPresetId(const ButtonSlotConfig& slot);
 
-const char* padConfigButtonLabel(size_t buttonIndex, const ButtonSlotConfig& slot);
+const char* padConfigButtonLabel(const ButtonSlotConfig& slot);
 
 bool padConfigParseEnterDelayMs(const char* value, uint16_t& outMs);
