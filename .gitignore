@@ -1,0 +1,7 @@
+.pio/
+.platformio/
+.vscode/
+.DS_Store
+*.orig
+*~
+Thumbs.db
