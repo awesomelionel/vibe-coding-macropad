@@ -1,4 +1,5 @@
 # 3-Key Macropad for vibe coding using a XIAO ESP32S3 from SEEED Studio 
+<img width="500" alt="MACROPAD 4x5" src="https://github.com/user-attachments/assets/b583feb3-eba1-4f74-a50e-89c1899fa4a0" />
 
 A three key macro pad that I created so that I can use it as a wireless toggle switch to record and transcribe my voice for vibe coding, taking notes, and basically interacting with my computer.
 
