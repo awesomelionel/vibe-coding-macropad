@@ -126,7 +126,7 @@ The low profile keycaps however should be printed at a 0.08 (Extra Fine) Layer h
 
 ## FAQ
 ### 1. Why not a nRF52840 instead of an ESP32s3?
-It what I had available and also slightly cheaper than the nRF52840 version from SEEED STUDIO. 
+It was what I had available and also slightly cheaper than the nRF52840 version from SEEED STUDIO. 
 
 ### 2. Like why would one need this?
 I've seen macropads used for e-readers and ipads in this form factor but I thought if I added a camera hotshoe at the top then I could clip on a wireless mic that is attached to my computer so that I can talk to it. You can achieve the same without both of these things but I think it's pretty quirky and cool.
